@@ -4,19 +4,19 @@
 
 module.exports = {
     // Bot Owner Configuration
-    ownerNumber: ['9876543210'], // Add your number without + or spaces (e.g., 919876543210)
-    ownerName: ['Knight Bot Mini'], // Owner names corresponding to ownerNumber array
+    ownerNumber: ['2349160988166'], // Add your number without + or spaces (e.g., 919876543210)
+    ownerName: ['Avengers'], // Owner names corresponding to ownerNumber array
     
     // Bot Configuration
-    botName: 'Knight Bot Mini',
+    botName: 'Avengers',
     prefix: '.',
     sessionName: 'session',
-    sessionID: process.env.SESSION_ID || '', //Paste your session here 
+    sessionID: process.env.SESSION_ID || 'KnightBot!H4sIAAAAAAAAA5VUXbOiOBD9K1N5vdYIiIBW3apRRMRP/ATZmocAAaMQIAkoTvnft/DOnTsPu7N335JO6vTpPqf7ByAZZmiGatD/AXKKK8hRc+R1jkAfDMsoQhS0QAg5BH1grsr5MKxviMiTaupZXeSc4L2QbpubZ67otGDq3iETa2csXsGjBfLST3DwB0A8idW1He3Vmxu7m5231aqY8unJul+IfwmloaGt5l50vxLjFTwaRIgpJrGRn1CKKExmqLYhpp+jX896gifvjjW/29fp3SxkSYfegRZRYkjJMoRmJ5X8cyKY8efoZy6jRyeWBUODy/GLVCeOH0vHUJtEHr6xnTQKz5ZYh3YneKPPcExQaIWIcMzrT/cdD9uaoJ2T6TXIxrL0cg43LydRYqp9Ns+KsDrt7suzN5ubzieJV2vHZ1g2Kr7qbLN0PI3UbKNW88FMMVfRxZBm4e2uddqpe/yduE3fvXL5P30vRoF7cjPf5pMX+RgvagRTxWMdcSrzEXwpepfk7kZBlDrsc/T364OSwSzR2wjCTdlWlOVIGFsv18OYy7ewXu/NeH+UdUcXPuhDXtI/sWwL7mRQ3Texmly7lhivLFIFthXiqBNDQ2nProth2p3VFVH03kg6dFzTciXbPuejy2S8E9HY8PZKd3RH42h93ovypPDi6+uzoguqrRD0xUcLUBRjxinkOCPPmCC0AAyrLQoo4s/2gpzgoDwStj5KPWfvLcrLyh7v8a7OuNI2BbEbWeZJnJ5OzvoVtEBOswAxhsIJZjyj9QIxBmPEQP+v7y1A0I2/Cdek64gtEGHK+J6UeZLB8F3V90cYBFlJ+LYmgd4cEAV94SOMOMckZk0fSwJpcMIV0k+QM9CPYMLQrwoRRSHoc1qiX1OrZ2HT+M1EG7j2rAdaIH0KgkPQB1JH7omK0NM0UVH64jf29drAwjz/ShAHLUBg8xvoGeGI8C8BRZBn9AtmX3wYXEALJE8cURDlriSqarfTFRSpL35r4o9fFTQJQ8QhTliDtsToOhuMjMUOkV5smgMjHujxAHxU/G6dN2mCjd9LzAtji2TpHHb+9qYtb2joXhjqBE5PunurS6kUmXwQXv8BpBlmRbejLFGLMFjyUgmGnkZXvNeWhdWVuGPcpotoiLeCRnu1vggmaTX3b9I5upDNPZqSvTrx7XmnuPDCHtRDlUwi9TyKX5tsIapwgH5PFvi9FWft0lerVWy67bMg6K7dTebFbXuUZl1andNCuOmHKjmlA1e5b7HlOPl4m9VTomt7mxO6nd1o9zTbYvG+dUOzxvGbqZ9DlfxcZvhpt0bL5hph9NwNPzX7T23fiDcWFB6t3zB+bpt/mdihazhtb5PP56Pp7pDsJYFFo8CND935hHfGVcikXT4vi2I1DsHj8b0F8gTyKKMp6AOW+hC0AM3KxtAWibI/ZNL1hWXEsdWUnUDGBx9DssMpYhymOeiLaq+raJIoSY+/AezWMjNaBwAA', //Paste your session here 
     newsletterJid: '120363161513685998@newsletter', // Newsletter JID for menu forwarding
     updateZipUrl: 'https://github.com/mruniquehacker/KnightBot-Mini/archive/refs/heads/main.zip', // URL to latest code zip for .update command
     
         // Sticker Configuration
-        packname: 'Knight Bot',
+        packname: 'Avengers',
     
         // Bot Behavior
         selfMode: false, // Private mode - only owner can use commands
